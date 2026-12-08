@@ -358,7 +358,7 @@ if ticker_symbol:
             st.markdown(f"### Fundamental Performance ({info.get('financialCurrency', 'N/A')})")
             
             # Extract specific rows for historical fundamentals
-            revenue = qtr_financials.loc['Total Revenue'] if 'Total Revenue' in qtr_financials.index else pd.Series()
+            revenue = qtr_financials.loc['Operating Revenue'] if 'Operating Revenue' in qtr_financials.index else pd.Series()
             net_income = qtr_financials.loc['Net Income'] if 'Net Income' in qtr_financials.index else pd.Series()
             capex = qtr_cashflow.loc['Capital Expenditure'] if 'Capital Expenditure' in qtr_cashflow.index else pd.Series()
 
