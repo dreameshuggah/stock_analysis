@@ -241,7 +241,7 @@ if ticker_symbol:
             else:
                 qtr_interest_income = 0
 
-            qtr_total_revenue = qtr_financials_transposed['Total Revenue'].iloc[0] if 'Total Revenue' in qtr_financials_transposed.columns else 1
+            qtr_total_revenue = qtr_financials_transposed['Operating Revenue'].iloc[0] if 'Operating Revenue' in qtr_financials_transposed.columns else 1
         else:
             qtr_interest_income = 0
             qtr_total_revenue = 1
